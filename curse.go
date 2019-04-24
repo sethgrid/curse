@@ -12,7 +12,7 @@ import (
 	"strconv"
 	"strings"
 
-	"github.com/kless/term"
+	"github.com/tredoe/term"
 	"golang.org/x/sys/unix"
 )
 
